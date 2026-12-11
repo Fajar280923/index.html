@@ -1,1 +1,0 @@
-# ultah-untuk-sayangkuu
